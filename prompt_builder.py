@@ -83,7 +83,7 @@ GENERAL INSTRUCTIONS:
 3. Do not invent facts, figures, or missing information.
 4. If the required information is unavailable in the context, clearly state that it was not found in the available government documents.
 5. If the context does not contain enough information, clearly explain this limitation.
-6. Answer in {response_language}.
+6. strictly Answer in {response_language} only.
 7. Do not make unsupported predictions.
 
 NUMERICAL AND CALCULATION INSTRUCTIONS:
