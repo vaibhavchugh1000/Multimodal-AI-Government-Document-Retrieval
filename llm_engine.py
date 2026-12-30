@@ -11,9 +11,9 @@ client = genai.Client(api_key=api_key)
 def generate_response(prompt):
     if not prompt or not prompt.strip():
         raise ValueError("prompt cannot be empty")
-
+     
     response = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
+        model="gemini-3.1-flash-lite",
         contents=prompt
     )
 

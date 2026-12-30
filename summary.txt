@@ -1,0 +1,50 @@
+ ▐▛███▛█   Claude Code v2.1.358
+▝▜██████▀  Opus 5.6 · Claude Pro
+ ▝▝   ▝▝   ~\OneDrive\Documents\College\Sem-7\subjects\Major Project\multim…
+
+  Dream even bigger with Opus 5.6 and Sonnet 5.6. /model to switch
+
+❯ explain in brief what this project is about ?                                 
+
+  No result recorded for 1 call (ctrl+o to expand)
+  ⎿  $ git ls-files | head -80; head -c 7000 README.md; echo; echo ----; head -c 3500 retriever.py; echo ----; head -c 2500 llm_engine.py
+  ⎿  Interrupted · What should Claude do instead?
+
+❯ explain what this project is about ?                                          
+
+● I'll just read the README this time instead of running a shell command.
+
+  Read 1 file (ctrl+o to expand)
+
+● This project is a question-answering system for government documents. An admin
+  uploads files, and users ask questions in plain language and get answers
+  drawn from those files, with sources shown.
+
+  The problem it solves: many government documents are scans, images or tables,
+  often in Indian languages, so ordinary text search misses much of their
+  content.
+
+  How it works
+  1. Upload: an admin adds PDF, DOCX or TXT files through a Flask web app.
+  2. Extract: text is read directly where possible, and scanned pages go through
+     Tesseract OCR.
+  3. Index: the text is cleaned, split into chunks, converted to multilingual
+     embeddings (MiniLM) and stored in ChromaDB.
+  4. Ask: the user's question is embedded too, and the most similar chunks are
+     retrieved. retriever.py, which you have open, is the module for this step.
+  5. Answer: those chunks and the question go to Google Gemini, which writes an
+     answer based on the documents rather than only its general knowledge.
+
+  This approach is called Retrieval-Augmented Generation (RAG). It's
+  "multimodal" because it handles scanned and image content as well as text.
+
+  Other features
+  - Language detection for 13 languages, including English, Hindi, Tamil and
+    Bengali
+  - Duplicate detection, so unchanged files aren't processed again
+  - User feedback on answers, intended as the basis for a future self-improving
+    version
+
+  This summary comes from the README; I haven't checked it against the code.
+
+✻ Churned for 8s · done 5:06 PM
